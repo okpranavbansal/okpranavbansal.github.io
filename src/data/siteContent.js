@@ -225,5 +225,18 @@ export const migrationsData = [
       { value: "25%", label: "Fewer noisy alerts" }
     ],
     description: "Supported the New Relic to Datadog move for ASTRA (OLX Indonesia): 80+ microservices and 9M+ MAU. Logs went to Grafana Loki. Langfuse is Wyzard-only, for LLM traces."
+  },
+  {
+    id: "database-mongodb",
+    title: "Database Infrastructure",
+    subtitle: "Atlas → GKE Self-Managed",
+    icon: Database,
+    from: "MongoDB Atlas",
+    to: "GKE Community Operator + mongot",
+    metrics: [
+      { value: "0", label: "Application code rewrites" },
+      { value: "Self-Managed", label: "Full governance on GKE" }
+    ],
+    description: "Migrated MongoDB workloads from MongoDB Atlas to a self-managed replica set on GKE using the MongoDB Community Kubernetes Operator and in-cluster mongot search daemon, cutting database licensing costs and establishing full infrastructure governance with zero application code rewrites."
   }
 ];
