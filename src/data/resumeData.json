@@ -99,19 +99,18 @@
           "title": "Senior AI Platform Engineer (Startup; ~35-person team)",
           "subtitle": "Apr 2026 – Present",
           "bullets": [
-            "Led cross-functional AWS → GCP migration for Wyzard's AI platform, executing zero-downtime cutovers for GKE workloads, Workload Identity and ArgoCD GitOps pipelines.",
-            "Reduced monthly messaging infrastructure cost by ~88% by migrating the microservice fleet from Confluent Cloud to GCP Managed Kafka via a zero-message-loss drain-and-repoint GitOps cutover inside a 4-hour window, with no application code rewrites.",
-            "Drove infrastructure security and compliance, establishing technical readiness for ISO 27001 certification through RBAC, network isolation and encryption aligned with SOC2/GDPR controls.",
-            "Maintained 99.99% uptime for chat infrastructure (XMPP, OpenAI APIs) supporting a **10k+ MAU** chatbot, by load testing and Linux resource tuning.",
-            "Engineered automated quality gates for AI model outputs on GCP Vertex AI, integrating Datadog and Langfuse telemetry to monitor model reliability and API latency."
+            "**Executed** zero-downtime cutovers for GKE workloads, Workload Identity and ArgoCD GitOps pipelines by leading cross-functional AWS → GCP migration for Wyzard's AI platform.",
+            "**Reduced** monthly messaging infrastructure cost by **~88%** by migrating the microservice fleet from Confluent Cloud to GCP MSAK via a zero-message-loss drain-and-repoint GitOps cutover inside a 4-hour window, with no application code rewrites.",
+            "**Maintained** **99.99% uptime** for chat infrastructure (**10k+ MAU**) by load testing and performing Linux resource tuning on XMPP and OpenAI API integrations.",
+            "**Improved** AI model output reliability by engineering automated quality gates on GCP Vertex AI and architecting real-time LLM observability (Datadog, Langfuse)."
           ]
         },
         {
           "title": "Engineer (DevOps / SRE)",
           "subtitle": "Nov 2025 – Mar 2026",
           "bullets": [
-            "Acted as primary platform engineer. Co-architected the ECS Fargate to GKE migration strategy with founders to support scalable AI model-serving.",
-            "Integrated Mozilla SOPS and Kustomize (KSOPS) to automate secrets decryption at deployment. Established ArgoCD GitOps pipelines, cutting manual deployment steps by 40% and reducing misconfiguration incidents."
+            "**Scaled** AI model-serving infrastructure and established disaster recovery baselines by co-architecting the AWS → GCP migration strategy (ECS Fargate → GKE) alongside founders.",
+            "**Reduced** manual deployment steps by **40%** and minimized misconfiguration incidents by automating secrets decryption (SOPS/KSOPS) and establishing ArgoCD GitOps pipelines."
           ]
         }
       ]
@@ -125,18 +124,18 @@
           "title": "Engineer (DevOps / SRE)",
           "subtitle": "Jun 2025 – Oct 2025",
           "bullets": [
-            "**ASTRA (OLX Indonesia):** Supported observability migration from New Relic to Datadog/Loki for 80+ microservices serving **9M+ MAU**, optimizing alerting thresholds to reduce noisy alerts by 25%.",
-            "**Wyzard.ai:** Reduced deployment failures by 30% by building CI/CD pipelines with auto-scaling runners and the LGTM observability stack.",
-            "**Wyzard.ai:** Executed AWS cross-account migrations, re-architecting IAM trust policies, VPC peering and network routing with zero production downtime.",
-            "**Wyzard.ai:** Reduced AWS infrastructure spend by 50–60% via Spot instance strategies and Linux-level RDS tuning; managed highly available databases with active backup strategies."
+            "**ASTRA (OLX Indonesia): Reduced** noisy alerts by **25%** for 80+ microservices serving **9M+ MAU** by optimizing alerting thresholds during a Datadog/Loki observability migration.",
+            "**Wyzard.ai: Improved** MTTR and reduced deployment failures by **30%** by building CI/CD pipelines with auto-scaling runners and deploying the LGTM observability stack.",
+            "**Wyzard.ai: Executed** cross-account AWS migrations with **zero production downtime** by re-architecting IAM trust policies, VPC peering and underlying network routing.",
+            "**Wyzard.ai: Reduced** AWS infrastructure spend by **50–60%** by implementing Spot instance strategies and Linux-level RDS tuning for highly available databases."
           ]
         },
         {
           "title": "Engineer Intern",
           "subtitle": "Converted to Full-Time · Jan 2024 – May 2025",
           "bullets": [
-            "Developed custom Python automation scripts alongside Terraform IaC, eliminating environment parity drift across dev, staging and production.",
-            "Containerized 5+ legacy monolithic applications with Docker by resolving deep Linux dependency conflicts, cutting release cycles from days to hours."
+            "**Eliminated** environment parity drift across dev, staging and production by developing custom Python automation scripts integrated with Terraform IaC.",
+            "**Accelerated** release cycles from days to hours for 5+ legacy monolithic applications by containerizing with Docker and resolving deep Linux dependency conflicts."
           ]
         }
       ]
@@ -144,8 +143,8 @@
   ],
   "projects": [
     {
-      "title": "Gemma 4 Serverless GPU Inference",
-      "description": "Deployed open-weights `google/gemma-4-E4B-it` on GCP Cloud Run with NVIDIA L4 GPUs, Run:ai GCS streamer for dynamic weight loading and vLLM FP8 quantization."
+      "title": "Gemma 4 Serverless Inference",
+      "description": "Deployed open-weights Gemma 4 on Cloud Run with NVIDIA L4 GPUs, Run:ai GCS streamer and vLLM FP8 quantization."
     },
     {
       "title": "AWS → GCP Migration Playbook",
