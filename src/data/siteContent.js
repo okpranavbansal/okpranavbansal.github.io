@@ -14,6 +14,11 @@ export const proofStats = [
     detail: "ECS Fargate to GKE",
   },
   {
+    value: "~44%",
+    label: "GCP spend reduced (2026)",
+    detail: "Compute, AI & lifecycle policies",
+  },
+  {
     value: "88%",
     label: "Messaging cost reduced",
     detail: "Confluent to GCP MSAK",
@@ -97,8 +102,9 @@ export const caseStudies = [
     type: "Operations",
     title: "Observability, cost and data operations",
     summary:
-      "Worked across telemetry, cost and data operations: New Relic to Datadog/Grafana/Loki migrations, Confluent to GCP MSAK messaging cutovers (~88% cost cut), MongoDB Atlas to GKE self-managed migration (Community Operator + mongot search), AWS Spot and RDS tuning and operational stores such as ClickHouse, DynamoDB and Neo4j.",
+      "Worked across telemetry, cost and data operations: New Relic to Datadog/Grafana/Loki migrations, Confluent to GCP MSAK messaging cutovers (~88% cost cut), GCP compute/AI right-sizing with GCS and image retention policies (~44% GCP spend cut), MongoDB Atlas to GKE self-managed migration (Community Operator + mongot search), AWS Spot and RDS tuning and operational stores such as ClickHouse, DynamoDB and Neo4j.",
     points: [
+      "GCP FinOps & Policies (~44% savings)",
       "Confluent to GCP MSAK (~88% savings)",
       "Datadog / Langfuse / Grafana / Loki",
       "MongoDB self-host (GKE Operator + mongot)",
