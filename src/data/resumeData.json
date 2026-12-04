@@ -100,7 +100,7 @@
           "subtitle": "Apr 2026 – Present",
           "bullets": [
             "**Executed** zero-downtime cutovers for GKE workloads, Workload Identity and ArgoCD GitOps pipelines by leading cross-functional AWS → GCP migration for Wyzard's AI platform.",
-            "**Reduced** monthly messaging infrastructure cost by **~88%** by migrating the microservice fleet from Confluent Cloud to GCP MSAK via a zero-message-loss drain-and-repoint GitOps cutover inside a 4-hour window, with no application code rewrites.",
+            "**Reduced** monthly GCP infrastructure spend by **~44%** by right-sizing compute, pruning idle resources, optimizing AI workloads and enforcing GCS, container image and AI governance policies.",
             "**Maintained** **99.99% uptime** for chat infrastructure (**10k+ MAU**) by load testing and performing Linux resource tuning on XMPP and OpenAI API integrations.",
             "**Improved** AI model output reliability by engineering automated quality gates on GCP Vertex AI and architecting real-time LLM observability (Datadog, Langfuse)."
           ]
@@ -109,7 +109,7 @@
           "title": "Engineer (DevOps / SRE)",
           "subtitle": "Nov 2025 – Mar 2026",
           "bullets": [
-            "**Scaled** AI model-serving infrastructure and established disaster recovery baselines by co-architecting the AWS → GCP migration strategy (ECS Fargate → GKE) alongside founders.",
+            "**Reduced** monthly messaging infrastructure cost by **~88%** by migrating the microservice fleet from Confluent Cloud to GCP MSAK via a zero-message-loss drain-and-repoint GitOps cutover inside a 4-hour window, with no application code rewrites.",
             "**Reduced** manual deployment steps by **40%** and minimized misconfiguration incidents by automating secrets decryption (SOPS/KSOPS) and establishing ArgoCD GitOps pipelines."
           ]
         }
