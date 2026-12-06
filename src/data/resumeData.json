@@ -148,7 +148,7 @@
     },
     {
       "title": "AWS → GCP Migration Playbook",
-      "description": "Authored a comprehensive migration guide covering ECS→GKE workload migration, IAM-to-Workload-Identity mapping and VPC networking rebuild."
+      "description": "Authored a technical migration playbook covering ECS→GKE workload migration, IAM-to-Workload-Identity mapping and VPC networking rebuild."
     },
     {
       "title": "Hackathon 2025 (Runner Up)",
