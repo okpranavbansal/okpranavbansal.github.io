@@ -23,10 +23,12 @@
     "Core SRE": [
       "SLI/SLO Design",
       "Error Budget Management",
-      "Incident Response",
+      "Incident Command",
       "Blameless Postmortems",
       "Toil Reduction",
-      "Capacity Planning"
+      "Capacity Planning",
+      "Disaster Recovery",
+      "ISO 27001/SOC2/GDPR"
     ],
     "Cloud & Infrastructure": [
       "GCP (GKE, Cloud Run, Cloud Build)",
@@ -38,7 +40,8 @@
       "Workload Identity",
       "Gateway API",
       "Cloud Armor",
-      "IAM"
+      "IAM",
+      "VPC Peering"
     ],
     "AI/ML Ops": [
       "GCP Vertex AI (Model Garden, Agent Engine)",
@@ -66,7 +69,9 @@
       "Grafana",
       "Loki",
       "Tempo",
-      "Kafbat"
+      "Kafbat",
+      "Chaos Engineering",
+      "Load Testing (k6/Locust)"
     ],
     "Self-hosted Tools": [
       "Metabase",

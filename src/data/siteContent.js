@@ -116,19 +116,19 @@ export const caseStudies = [
 
 export const labProjects = [
   {
-    title: 'AWS to GCP Migration Playbook',
-    status: 'Documentation system',
-    text: 'A practical guide for ECS to GKE workload movement, IAM to Workload Identity mapping and VPC/network rebuild decisions.',
+    title: "AWS to GCP Migration Playbook",
+    status: "Documentation system",
+    text: "A practical guide for ECS to GKE workload movement, IAM to Workload Identity mapping and VPC/network rebuild decisions.",
   },
   {
-    title: 'Real-time Analytics Hackathon',
-    status: 'Runner Up, 2025',
-    text: 'Built a Kafka, Apache Pinot and Superset analytics platform under hackathon constraints.',
+    title: "Real-time Analytics Hackathon",
+    status: "Runner Up, 2025",
+    text: "Built a Kafka, Apache Pinot and Superset analytics platform under hackathon constraints.",
   },
   {
-    title: 'Gemma 4 Serverless GPU Inference',
-    status: 'Serverless AI inference',
-    text: 'Deployed google/gemma-4-E4B-it on Cloud Run with an NVIDIA L4 GPU, a Run:ai GCS streamer and vLLM FP8 quantization.',
+    title: "Gemma 4 Serverless GPU Inference",
+    status: "Serverless AI inference",
+    text: "Deployed google/gemma-4-E4B-it on Cloud Run with an NVIDIA L4 GPU, a Run:ai GCS streamer and vLLM FP8 quantization.",
   },
 ];
 
