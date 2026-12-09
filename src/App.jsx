@@ -513,7 +513,7 @@ function App() {
               <BadgeCheck aria-hidden="true" />
               Open to SRE, platform and AI infrastructure conversations
             </span>
-            <h2>Hiring for SRE or platform roles? Let’s talk.</h2>
+            <h2>Hiring for SRE or platform roles? Let's talk.</h2>
           </div>
           <div className="contact-actions">
             <a
