@@ -325,7 +325,7 @@ function App() {
         </section>
 
         <section className="profile-grid reveal-on-scroll" aria-label="Operating profile">
-          <Card className="profile-card lead-card card--static" as="div" hasShadow>
+          <Card className="profile-card card--static" as="div" hasShadow>
             <SectionHeader
               eyebrow="Operating Profile"
               title="Production platform work, explained through evidence."
