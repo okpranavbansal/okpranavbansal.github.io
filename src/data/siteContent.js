@@ -19,7 +19,7 @@ export const proofStats = [
     detail: "Compute, AI & lifecycle policies",
   },
   {
-    value: "88%",
+    value: "~88%",
     label: "Messaging cost reduced",
     detail: "Confluent to GCP MSAK",
   },
@@ -40,7 +40,7 @@ export const proofStats = [
   },
   {
     value: "99.99%",
-    label: "Chatbot Uptime",
+    label: "Chat-infra uptime",
     detail: "10k+ MAU (XMPP/OpenAI)",
   },
 ];
@@ -128,7 +128,7 @@ export const labProjects = [
   {
     title: "Gemma 4 Serverless GPU Inference",
     status: "Serverless AI inference",
-    text: "Deployed google/gemma-4-E4B-it on Cloud Run with an NVIDIA L4 GPU, a Run:ai GCS streamer and vLLM FP8 quantization.",
+    text: "Deployed google/gemma-4-E4B-it on Cloud Run with NVIDIA L4 GPUs, a Run:ai GCS streamer and vLLM FP8 quantization.",
   },
 ];
 
@@ -143,7 +143,7 @@ export const faq = [
   },
   {
     q: "What stack is interview-ready?",
-    a: "Kubernetes, GKE, Cloud Run, AWS, GCP, Terraform, Argo CD, SOPS, Datadog, Langfuse, MSAK/Kafka, Vertex AI, OpenAI APIs, Python and Bash.",
+    a: "Kubernetes, GKE, Cloud Run, AWS, GCP, Terraform, Argo CD, SOPS, Datadog, Langfuse, MSAK/Kafka, MongoDB (GKE Operator + mongot), Vertex AI, OpenAI APIs, Python and Bash.",
   },
   {
     q: "What makes the profile different from generic DevOps?",
@@ -214,7 +214,7 @@ export const migrationsData = [
     from: "Confluent Cloud",
     to: "GCP Managed Service for Kafka",
     metrics: [
-      { value: "88%", label: "Reduction in messaging costs" },
+      { value: "~88%", label: "Reduction in messaging costs" },
       { value: "0", label: "Application code rewrites" }
     ],
     description: "Moved event streaming from Confluent to Google Cloud's managed Kafka. Monthly messaging cost fell by about 88%. The cutover finished inside a 4-hour window, with no lost messages and no application code changes."

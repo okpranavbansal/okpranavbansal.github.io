@@ -20,7 +20,7 @@
     }
   ],
   "skills": {
-    "Core SRE": [
+    "Core SRE & SecOps": [
       "SLI/SLO Design",
       "Error Budget Management",
       "Incident Command",
@@ -84,6 +84,7 @@
       "Python",
       "Bash",
       "Java",
+      "Linux",
       "PostgreSQL",
       "Valkey/Redis",
       "MongoDB (GKE Community Operator + mongot)",
@@ -153,7 +154,7 @@
     },
     {
       "title": "AWS → GCP Migration Playbook",
-      "description": "Authored a technical migration playbook covering ECS→GKE workload migration, IAM-to-Workload-Identity mapping and VPC networking rebuild."
+      "description": "Authored a step-by-step migration guide covering ECS→GKE workload migration, IAM-to-Workload-Identity mapping and VPC networking rebuild."
     },
     {
       "title": "Hackathon 2025 (Runner Up)",
