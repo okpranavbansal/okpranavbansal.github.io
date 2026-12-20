@@ -176,6 +176,12 @@
     font-size: 0.72rem;
     padding: 16px 14px 18px;
   }
+
+  .boot-log-line {
+    white-space: normal;
+    overflow: visible;
+    overflow-wrap: anywhere;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

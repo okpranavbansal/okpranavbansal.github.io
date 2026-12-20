@@ -118,12 +118,38 @@ export const labProjects = [
   {
     title: "AWS to GCP Migration Playbook",
     status: "Documentation system",
+    href: "https://github.com/okpranavbansal/aws-to-gcp-migration-playbook",
     text: "A practical guide for ECS to GKE workload movement, IAM to Workload Identity mapping and VPC/network rebuild decisions.",
+  },
+  {
+    title: "Kubernetes Cost Optimizer",
+    status: "FinOps & Spot Terraform",
+    href: "https://github.com/okpranavbansal/k8s-cost-optimizer",
+    text: "Terraform modules and automation scripts for ECS Fargate Spot (50/50) capacity providers, right-sizing and lifecycle cleanup (50-60% AWS spend reduction).",
+  },
+  {
+    title: "GKE Observability Stack",
+    status: "Reference telemetry stack",
+    href: "https://github.com/okpranavbansal/gke-observability-stack",
+    text: "Production-shaped Prometheus, Grafana, Loki and Tempo stack on GKE using Workload Identity and Kustomize.",
+  },
+  {
+    title: "SRE Production Runbooks",
+    status: "Incident response library",
+    href: "https://github.com/okpranavbansal/sre-runbooks",
+    text: "Battle-tested runbooks, SLO alert templates and on-call checklists for Kubernetes, Cloud DNS and Kafka cutovers.",
   },
   {
     title: "Real-time Analytics Hackathon",
     status: "Runner Up, 2025",
+    href: "https://github.com/okpranavbansal/kafka-realtime-analytics",
     text: "Built a Kafka, Apache Pinot and Superset analytics platform under hackathon constraints.",
+  },
+  {
+    title: "Gram Terminal Text Editor",
+    status: "Systems C (POSIX termios)",
+    href: "https://github.com/okpranavbansal/gram-text-editor",
+    text: "Vim-style terminal text editor built from scratch in C with raw escape-sequence terminal I/O and incremental search.",
   },
   {
     title: "Gemma 4 Serverless GPU Inference",
@@ -139,7 +165,7 @@ export const faq = [
   },
   {
     q: "What is the strongest proof signal?",
-    a: "The biggest measured results are the ~88% messaging-cost cut (Confluent to GCP Kafka) and the zero-downtime AWS to GCP cutover at Wyzard.",
+    a: "Top verified metrics include ~88% messaging-cost reduction (Confluent to GCP MSAK), ~44% monthly GCP spend reduction, 99.99% chat-infra uptime (10k+ MAU), and a zero-downtime AWS to GCP cutover at Wyzard.",
   },
   {
     q: "What stack is interview-ready?",
@@ -158,6 +184,7 @@ export const navItems = [
   ["Experience", "#experience"],
   ["Curiosity", "#lab"],
   ["Education", "#education"],
+  ["Contact", "#contact"],
 ];
 
 export const bootLogLines = [
@@ -185,9 +212,9 @@ export const certificationShowcase = [
   },
   {
     title: "Kubernetes for Beginners",
-    issuer: "Course certificate",
+    issuer: "IBM Full Stack / CKA In Progress",
     type: "Container orchestration foundation",
-    proof: "Credential details listed on LinkedIn or available on request.",
+    proof: "Covered via IBM Full Stack Developer certificate (Coursera N6RXJC2C69T8); CKA certification target Dec 31, 2026.",
     href: "https://www.linkedin.com/in/okpranavbansal/details/certifications/",
   },
 ];
@@ -204,7 +231,7 @@ export const migrationsData = [
       { value: "0", label: "Downtime during cutover" },
       { value: "Route 53", label: "Moved to Cloud DNS" }
     ],
-    description: "Led the migration of the Wyzard AI platform from AWS to GCP. Mapped AWS IAM roles to GCP Workload Identity, resolved ARM (Graviton) to x86 package dependencies, transitioned from ECS to GKE and enforced GitOps delivery via ArgoCD with zero production downtime."
+    description: "Led the migration of the Wyzard AI platform from AWS to GCP. Mapped AWS IAM roles to GCP Workload Identity, resolved ARM (Graviton) to x86 package dependencies, transitioned from ECS to GKE and enforced GitOps delivery via Argo CD with zero production downtime."
   },
   {
     id: "messaging-msak",

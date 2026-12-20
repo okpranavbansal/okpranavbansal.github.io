@@ -130,7 +130,7 @@ function App() {
           }
         });
       },
-      { threshold: 0.1 },
+      { threshold: 0.01 },
     );
     const revealElements = document.querySelectorAll(".reveal-on-scroll");
     revealElements.forEach((el) => revealObserver.observe(el));
@@ -450,7 +450,21 @@ function App() {
               <Card key={project.title} className="lab-card card--static">
                 <div>
                   <span>{project.status}</span>
-                  <h3>{project.title}</h3>
+                  <h3>
+                    {project.href ? (
+                      <a
+                        className="lab-link"
+                        href={project.href}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {project.title}
+                        <ExternalLink size={14} aria-hidden="true" />
+                      </a>
+                    ) : (
+                      project.title
+                    )}
+                  </h3>
                 </div>
                 <p>{project.text}</p>
               </Card>
@@ -489,6 +503,7 @@ function App() {
                       href={cert.href}
                       target="_blank"
                       rel="noreferrer"
+                      aria-label={`View ${cert.title} on LinkedIn`}
                       title={`Open ${cert.title} details on LinkedIn`}
                     >
                       <ExternalLink aria-hidden="true" />
@@ -503,6 +518,7 @@ function App() {
         </section>
 
         <Card
+          id="contact"
           className="contact-section reveal-on-scroll card--static"
           aria-label="Contact"
           as="section"

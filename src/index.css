@@ -94,8 +94,8 @@
   --muted: #475569;
   --soft: #64748b;
   
-  --accent-cyan: #0891b2;
-  --accent-cyan-glow: rgba(8, 145, 178, 0.15);
+  --accent-cyan: #0e7490;
+  --accent-cyan-glow: rgba(14, 116, 144, 0.15);
   --accent-indigo: #4f46e5;
   --accent-indigo-glow: rgba(79, 70, 229, 0.15);
   --accent-emerald: #059669;
@@ -113,11 +113,11 @@ html {
 body {
   min-width: 320px;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
+  overflow-wrap: break-word;
   background:
     radial-gradient(circle at 20% 0%, var(--accent-cyan-glow), transparent 50rem),
     var(--bg);
-  background-attachment: fixed;
 }
 
 h1, h2, h3, h4, h5, h6 {
