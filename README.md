@@ -16,11 +16,13 @@ This repository hosts the source code for [okpranavbansal.github.io](https://okp
 ## Local Development
 
 1. Install dependencies:
+
    ```bash
    npm install
    ```
 
 2. Start the development server:
+
    ```bash
    npm run dev
    ```
