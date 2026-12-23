@@ -9,7 +9,11 @@
     "build": "npm run sync:optional && vite build",
     "sync:optional": "node scripts/sync-resume.js --optional",
     "lint": "eslint .",
+    "audit": "npm audit --audit-level=low",
     "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   },
   "dependencies": {
     "lucide-react": "^1.17.0",
