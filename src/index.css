@@ -28,7 +28,7 @@
   --panel-hover: rgba(255, 255, 255, 0.08);
   --surface-subtle: rgba(255, 255, 255, 0.035);
   
-  --glass-bg: rgba(15, 15, 18, 0.45);
+  --glass-bg: rgba(15, 15, 18, 0.94);
   --glass-border: rgba(255, 255, 255, 0.08);
   --glass-border-hover: rgba(255, 255, 255, 0.15);
   --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.36);
@@ -82,7 +82,7 @@
   --panel-hover: rgba(15, 23, 42, 0.06);
   --surface-subtle: rgba(15, 23, 42, 0.04);
   
-  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-bg: rgba(255, 255, 255, 0.94);
   --glass-border: rgba(15, 23, 42, 0.08);
   --glass-border-hover: rgba(15, 23, 42, 0.15);
   --glass-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.08);

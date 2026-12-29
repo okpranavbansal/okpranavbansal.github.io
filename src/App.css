@@ -88,7 +88,7 @@
 .topbar nav {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: safe center;
   gap: 6px;
   min-width: 0;
   overflow-x: auto;
@@ -305,7 +305,7 @@ main > section[id] {
 
 .proof-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
   gap: 12px;
 }
 
@@ -1072,13 +1072,14 @@ main > section[id] {
   color: var(--muted);
 }
 
-.migration-btn:hover,
-.migration-btn:focus-visible {
+.migration-btn:hover {
   background: var(--panel-soft);
   color: var(--text);
 }
 
 .migration-btn:focus-visible {
+  background: var(--panel-soft);
+  color: var(--text);
   outline: 2px solid var(--accent-cyan);
   outline-offset: 2px;
 }

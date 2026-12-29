@@ -130,7 +130,7 @@
           "title": "Engineer (DevOps / SRE)",
           "subtitle": "Jun 2025 – Oct 2025",
           "bullets": [
-            "**ASTRA (OLX Indonesia): Reduced** noisy alerts by **25%** for 80+ microservices serving **9M+ MAU** by optimizing alerting thresholds during a Datadog/Loki observability migration.",
+            "**ASTRA (OLX Indonesia): Supported** a Datadog/Loki observability migration across 80+ microservices (**9M+ MAU**), cutting noisy alerts by **25%** via threshold tuning.",
             "**Wyzard.ai: Improved** MTTR and reduced deployment failures by **30%** by building CI/CD pipelines with auto-scaling runners and deploying the LGTM observability stack.",
             "**Wyzard.ai: Executed** cross-account AWS migrations with **zero production downtime** by re-architecting IAM trust policies, VPC peering and underlying network routing.",
             "**Wyzard.ai: Reduced** AWS infrastructure spend by **50–60%** by implementing Spot instance strategies and Linux-level RDS tuning for highly available databases."

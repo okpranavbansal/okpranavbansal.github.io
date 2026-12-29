@@ -173,7 +173,7 @@ export const faq = [
   },
   {
     q: "What makes the profile different from generic DevOps?",
-    a: "Deep in SRE and platform work, with a product and AI mindset. The 9M+ MAU figure is ASTRA at Roundcircle, not Wyzard.",
+    a: "Deep production ownership in SRE and AI platform operations alongside systems fundamentals — spanning Wyzard.ai's AI platform and prior ASTRA (OLX Indonesia, 9M+ MAU) observability support at Roundcircle.",
   },
 ];
 
@@ -214,7 +214,7 @@ export const certificationShowcase = [
     title: "Kubernetes for Beginners",
     issuer: "IBM Full Stack / CKA In Progress",
     type: "Container orchestration foundation",
-    proof: "Covered via IBM Full Stack Developer certificate (Coursera N6RXJC2C69T8); CKA certification target Dec 31, 2026.",
+    proof: "Covered via IBM Full Stack Developer certificate (Coursera N6RXJC2C69T8); CKA certification target late Jan / Feb 2027.",
     href: "https://www.linkedin.com/in/okpranavbansal/details/certifications/",
   },
 ];
@@ -254,10 +254,10 @@ export const migrationsData = [
     from: "New Relic APM",
     to: "Datadog and Grafana Loki",
     metrics: [
-      { value: "Supported", label: "Not the owner of the fleet move" },
+      { value: "9M+ MAU", label: "Platform scale (support role)" },
       { value: "25%", label: "Fewer noisy alerts" }
     ],
-    description: "Supported the New Relic to Datadog move for ASTRA (OLX Indonesia): 80+ microservices and 9M+ MAU. Logs went to Grafana Loki. Langfuse is Wyzard-only, for LLM traces."
+    description: "Supported the New Relic to Datadog observability migration for ASTRA (OLX Indonesia) across 80+ microservices serving 9M+ MAU, routing logs to Grafana Loki and tuning alert thresholds to cut alert noise by 25%."
   },
   {
     id: "database-mongodb",
