@@ -29,7 +29,7 @@ export const proofStats = [
     detail: "GitOps + KSOPS flow",
   },
   {
-    value: "50-60%",
+    value: "50–60%",
     label: "AWS spend reduced (2025)",
     detail: "Spot + RDS tuning",
   },
@@ -125,7 +125,7 @@ export const labProjects = [
     title: "Kubernetes Cost Optimizer",
     status: "FinOps & Spot Terraform",
     href: "https://github.com/okpranavbansal/k8s-cost-optimizer",
-    text: "Terraform modules and automation scripts for ECS Fargate Spot (50/50) capacity providers, right-sizing and lifecycle cleanup (50-60% AWS spend reduction).",
+    text: "Terraform modules and automation scripts for ECS Fargate Spot (50/50) capacity providers, right-sizing and lifecycle cleanup (50–60% AWS spend reduction).",
   },
   {
     title: "GKE Observability Stack",
@@ -165,7 +165,7 @@ export const faq = [
   },
   {
     q: "What is the strongest proof signal?",
-    a: "Top verified metrics include ~88% messaging-cost reduction (Confluent to GCP MSAK), ~44% monthly GCP spend reduction, 99.99% chat-infra uptime (10k+ MAU), and a zero-downtime AWS to GCP cutover at Wyzard.",
+    a: "Top verified metrics include ~88% messaging-cost reduction (Confluent to GCP MSAK), ~44% monthly GCP spend reduction, 99.99% chat-infra uptime (10k+ MAU) and a zero-downtime AWS to GCP cutover at Wyzard.",
   },
   {
     q: "What stack is interview-ready?",
